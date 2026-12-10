@@ -3,3 +3,6 @@ Fenrir is a multiparadigm (mostly array, logical, and functional) programming la
 
 # Why make Fenrir?
 Array and data languages are nice, aren't they? But they're usually slow as fuck. So Fenrir has been tirelessly optimized to surpass most of the other array languages in raw performance at the tasks they were designed for. It's comparable to Futhark which I only found out about late into development. It's compiled and has much better speed than its predecessor languages like Elixir, APL, J, BQN, and Julia. Fenrir has some of the same design goals as Futhark and Julia, and some design inspirations from the two. But Fenrir is close to Futhark in performance and much faster than Fenrir. Another language to namedrop here is R. R is pretty awesome in its abstractions for data but it's also really slow. So a goal for Fenrir is to make abstractions similar to R at a performance more comparable to Fortran or Futhark.
+
+# Why should I use Fenrir over another language?
+It's faster and is designed for more convenient abstractions than other languages. Plus it can be compiled for freestanding targets, which other array languages generally can't be. It's exceptionally good for a game engine, for graphics programming, and data analysis. Though I wouldn't recommend it for big projects just yet, it's new and it has a small ecosystem. Still, it's nice to play around with.
