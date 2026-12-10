@@ -1,3 +1,2 @@
 # What is this language?
-Fenrir is a multiparadigm (mostly array, logical, and functional) programming language inspired by Julia and Elixir, mostly. It's designed to make very high performance array programming very easy, safe, and explicit.
-
+Fenrir is a multiparadigm (mostly array, logical, and functional) programming language inspired by Julia and Elixir, mostly. It's designed to make very high performance and cross platform array programming, and data analysis/visualization/manipulation very easy, safe, and explicit. It has some pretty nice features as you'll come to find out, like making GPU and multicore programming with just a single tag, and having simple, identical abstractions for Windows and Linux APIs. It can also be used on freestanding environments, or for an OS kernel (wow!).
