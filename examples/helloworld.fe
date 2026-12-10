@@ -1,0 +1,5 @@
+import std.stdio.#printLn
+
+:main void do
+    printLn "hello world"
+end
