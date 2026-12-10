@@ -1,0 +1,29 @@
+import std.#stdio
+
+:fib i64 :n i64 do
+    :a i64 sub n 1f64
+    :b i64 sub n 2f64
+    if lt n 2f64 do
+        n
+    else do
+        :c i64 fib a
+        :d i64 fib b
+        add c d
+    end
+end
+
+:sumTo i64 :n i64 do
+    :a i64 sub n 1f64
+    if equals n 0f64 do
+        0f64
+    else do
+        :f i64 fib n
+        :s i64 sumTo a
+        add f s
+    end
+end
+
+:main void do
+    :total i64 sumTo 40i64
+    stdio.printLn total
+end
